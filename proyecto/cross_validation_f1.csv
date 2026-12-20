@@ -1,0 +1,4 @@
+﻿,F1 medio (CV),F1 std (CV)
+Regresión Logística,0.6653,0.0259
+Random Forest,0.6665,0.0354
+Gradient Boosting,0.6922,0.0292
